@@ -171,7 +171,7 @@ const updateMetaOnScroll = () => {
         const sectionId = currentSection.getAttribute('id');
         // Update document title based on section
         const titles = {
-            'anasayfa': 'Egzoz Tamiri Ankara | Profesyonel Egzoz Tamircisi',
+            'anasayfa': 'Egzoz Tamiri Nazilli | Profesyonel Egzoz Tamircisi',
             'hizmetler': 'Hizmetlerimiz | Egzoz Tamiri ve Değişimi',
             'hakkimizda': 'Hakkımızda | 15 Yıllık Tecrübe',
             'neden-biz': 'Neden Biz? | Güvenilir Egzoz Servisi',
